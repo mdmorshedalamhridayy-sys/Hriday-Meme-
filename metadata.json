@@ -1,0 +1,6 @@
+{
+  "name": "Hriday Meme Maker",
+  "description": "Premium Bengali Meme Maker app loaded with 100+ funny templates, AR stickers, remixes, AI captions, trending feed, local persistence, and integrated Google AdMob rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
